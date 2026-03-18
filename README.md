@@ -4,7 +4,8 @@ A professional e-commerce pet store built using Shopify.
 
 ## 🔗 Live Demo
 https://pawfectlyindia.myshopify.com
-
+password : Test@123
+you can access through the above password 
 ---
 
 ## ✨ Features
